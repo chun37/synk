@@ -1,0 +1,52 @@
+{
+  "name": "synk",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:server": "tsx server/index.ts",
+    "dev:web-client": "vite",
+    "dev:fuse-client": "tsx fuse-client/index.ts",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@hocuspocus/provider": "^3.4.4",
+    "@hocuspocus/server": "^3.4.4",
+    "@tiptap/core": "^3.22.2",
+    "@tiptap/extension-collaboration": "^3.22.2",
+    "@tiptap/pm": "^3.22.2",
+    "@tiptap/starter-kit": "^3.22.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "diff-match-patch": "^1.0.5",
+    "fuse-native": "^2.2.6",
+    "lucide-react": "^0.511.0",
+    "prosemirror-model": "^1.25.4",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-view": "^1.41.8",
+    "radix-ui": "^1.4.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "y-leveldb": "^0.2.0",
+    "y-prosemirror": "^1.3.7",
+    "yjs": "^13.6.30"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/diff-match-patch": "^1.0.36",
+    "@types/node": "^25.5.2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.1.8",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0",
+    "vitest": "^4.1.2"
+  }
+}

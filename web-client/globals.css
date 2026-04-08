@@ -1,0 +1,100 @@
+@import "tailwindcss" source(none);
+
+@source "../client";
+@source "../components";
+@source "../lib";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+}
+
+/* Editor styles */
+.tiptap {
+  outline: none;
+  flex: 1;
+}
+
+.tiptap div[data-type="scrapbox-line"] {
+  min-height: 1.5em;
+  line-height: 1.6;
+}
+
+.tiptap pre {
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 4px;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  margin: 8px 0;
+}
+
+.tiptap a[data-type="wiki-link"] {
+  color: #4a9;
+  text-decoration: none;
+  border-bottom: 1px solid #4a9;
+}
+
+.tiptap code {
+  background: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-family: monospace;
+}
+
+.tiptap .hashtag {
+  color: #888;
+  cursor: pointer;
+}
+
+.tiptap .hashtag:hover {
+  text-decoration: underline;
+}
+
+.syntax-hidden {
+  font-size: 0;
+  letter-spacing: -1px;
+}
